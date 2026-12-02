@@ -1,0 +1,3 @@
+ch = input()
+num = int(ch.strip("'"))
+print(num)
