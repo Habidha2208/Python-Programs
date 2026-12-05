@@ -1,0 +1,8 @@
+hour=int(input())
+if hour<=2 and hour>0:
+  price=30*hour
+elif hour>=3 and hour<=5:
+  price=2*30+(hour-2)*50
+else:
+  price=2*30+3*50+(hour-5)*40
+print(f"Parking Fee: Rs. {price}")
