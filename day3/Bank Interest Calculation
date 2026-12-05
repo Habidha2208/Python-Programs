@@ -1,0 +1,14 @@
+amount=int(input())
+if amount>0:
+  if amount>500000:
+    interest=8
+  elif amount>=200000 and amount<=500000:
+    interest=6
+  elif amount>=50000 and amount<=199999:
+    interest=4 
+  else:
+    interest=2
+  annual_interest=(amount)*(interest/100)
+  maturity_amt=amount+annual_interest
+  print(f"Annual Interest: Rs. {annual_interest:.2f}")
+  print(f"Maturity Amount: Rs. {maturity_amt:.2f}")
