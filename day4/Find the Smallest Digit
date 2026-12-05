@@ -1,0 +1,11 @@
+n=abs(int(input()))
+if n==0:
+  print("0")
+else:
+  small_n=10
+  while n>0:
+    digit=n%10
+    if digit<small_n:
+      small_n=digit
+    n=n//10
+  print(small_n)
