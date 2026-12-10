@@ -1,0 +1,8 @@
+t = int(input())
+for i in range(t):
+    op = input()
+    s = input()
+    if op == "ENCODE":
+        print(*[ord(ch) for ch in s])
+    else:
+        print("".join(chr(int(n)) for n in s.split()))
