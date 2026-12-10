@@ -1,0 +1,15 @@
+n=input()
+count1=count2=count3=count4=0
+for c in n:
+  if c.isupper():
+    count1+=1
+  elif c.islower():
+    count2+=1
+  elif c.isdigit():
+    count3+=1
+  else:
+    count4+=1
+print(count1)
+print(count2)
+print(count3)
+print(count4)
