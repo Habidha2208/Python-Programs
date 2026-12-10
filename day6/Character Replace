@@ -1,0 +1,4 @@
+n=input().lower()
+string1=input()
+string2=input()
+print(n.replace(string1,string2))
