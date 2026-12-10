@@ -1,0 +1,10 @@
+s=input().lower()
+vowel=0
+consonant=0
+for i in s:
+    a=ord(i)
+    if a==97 or a==101 or a==105 or a==111 or a==117:
+        vowel+=1
+    elif a>=97 and a<=122:
+        consonant+=1
+print(vowel,consonant)
