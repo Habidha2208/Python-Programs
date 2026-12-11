@@ -1,0 +1,7 @@
+string=input().lower()
+n=input()
+res=""
+for ch in string:
+  if ch!=n:
+    res=res+ch
+print(res)
