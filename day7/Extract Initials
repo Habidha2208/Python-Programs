@@ -1,0 +1,13 @@
+n=input()
+res=""
+ind=False
+for ch in n:
+  if ch!=" " and ch!='\t':
+    if ind==False:
+      if res!="":
+        res=res+"."
+      res=res+ch
+      ind=True
+  else:
+    ind=False
+print(res.upper(),end=" ")
