@@ -1,0 +1,12 @@
+n=input()
+count=0
+ind=False
+for i in n:
+  if i!=" " and i!='\t':
+    if ind==False:
+      count+=1
+      ind=True
+  else:
+    ind=False
+    
+print(count)
