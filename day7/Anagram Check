@@ -1,0 +1,6 @@
+x=input().lower()
+y=input().lower()
+if sorted(x)==sorted(y):
+  print("YES")
+else:
+  print("NO")
