@@ -1,0 +1,11 @@
+size=int(input())
+li=list(map(int,input().split()))
+positive=[]
+negative=[]
+for i in li:
+  if i>0:
+    positive.append(i)
+  if i<0:
+    negative.append(i)
+print(*positive)
+print(*negative)
