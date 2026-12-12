@@ -1,0 +1,9 @@
+value=int(input())
+li=list(map(int,input().split()))
+end=li.append(int(input()))
+val,pos=map(int,input().split())
+li.insert(pos,val)
+rem=int(input())
+li.remove(rem)
+for i in li:
+  print(i,end=" ")
