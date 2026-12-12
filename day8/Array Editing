@@ -1,0 +1,15 @@
+size=int(input())
+li=list(map(int,input().split()))
+op=input().split()
+if op[0]=="D":
+  index=int(op[1])
+  li.pop(index)
+else:
+  index=int(op[1])
+  x=int(op[2])
+  li[index]=x
+if len(li)==0:
+  print("EMPTY")
+else:
+  print(*li)
+  
