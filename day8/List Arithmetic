@@ -1,0 +1,15 @@
+li=list(map(int,input().split()))
+sum=0
+product=1
+for i in li:
+  sum+=i
+  product*=i
+print(sum)
+print(product)
+
+  
+  
+  
+  
+  
+  
